@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basics</title>
+    <style>
+        body {
+            background-color: pink;
+            margin: 0;
+        }
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 3em;
+        }
+        .shops {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        .shop {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        .shop img {
+            width: 300px;
+            height: 200px;
+            object-fit: contain;
+        }
+        hr {
+            width: 100%;
+            margin: 20px 0;
+        }
+        footer {
+            text-align: right;
+            font-style: italic;
+            font-family: monospace;
+            padding: 0 15px 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>- Basics &amp; Online Shops! -</h1>
+
+    <div class="shops">
+        <div class="shop">
+            <img src="ใส่ลิงก์รูปภาพร้านค้าที่_1" alt="Amazon">
+            <a href="https://www.amazon.com">Amazon</a>
+        </div>
+        <div class="shop">
+            <img src="ใส่ลิงก์รูปภาพร้านค้าที่_2" alt="eBay">
+            <a href="https://www.ebay.com">eBay</a>
+        </div>
+    </div>
+
+    <hr>
+
+    <footer>&copy; your_login 2026</footer>
+</body>
+</html>
