@@ -1,0 +1,139 @@
+:root {
+  --navy: #14213d;
+  --cream: #f6f4ef;
+  --paper: #ffffff;
+  --ink: #1b2028;
+  --crimson: #8f2d3a;
+  --brass: #a47138;
+  --rule: #d7d2c7;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: var(--ink); background: var(--cream); }
+
+/* Portal (index.html) */
+.uk-portal {
+  min-height: 100vh;
+  background: repeating-linear-gradient(90deg, rgba(20, 33, 61, 0.03) 0 1px, transparent 1px 64px), var(--cream);
+}
+.uk-shell { max-width: 1040px; }
+.uk-kicker { letter-spacing: 0.22em; font-size: 0.78rem; color: var(--crimson); font-weight: 700; }
+.uk-display { font-size: clamp(2.1rem, 5vw, 3.4rem); color: var(--navy); font-weight: 700; }
+.uk-sub { color: #4b5563; }
+
+.uk-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  height: 100%;
+  padding: 2.2rem 2rem;
+  text-decoration: none;
+  border: 2px solid var(--navy);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.uk-panel:hover { transform: translateY(-4px); box-shadow: 8px 8px 0 var(--navy); }
+.uk-panel-tour { background: var(--navy); color: #f6f4ef; }
+.uk-panel-dine { background: var(--paper); color: var(--ink); }
+.uk-num { font-size: 0.9rem; letter-spacing: 0.14em; opacity: 0.75; }
+.uk-tag-line { font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: #e2b879; }
+.uk-panel-dine .uk-tag-line { color: var(--crimson); }
+.uk-panel h2 { margin: 0; font-size: 2rem; }
+.uk-panel p { margin: 0; opacity: 0.88; }
+.uk-enter { margin-top: auto; padding-top: 1rem; font-weight: 700; }
+
+/* Shared Navigation & Section Headings */
+.uk-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.95rem 6%;
+  background: var(--navy);
+  color: #f6f4ef;
+  border-bottom: 3px solid var(--brass);
+}
+.uk-logo { color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 0.08em; }
+.uk-logo span { color: #e2b879; font-weight: 400; margin-left: 0.35rem; }
+.uk-links { display: flex; gap: 1.25rem; }
+.uk-links a { color: #f6f4ef; text-decoration: none; font-size: 0.95rem; }
+.uk-links a:hover { color: #e2b879; }
+
+.uk-pill {
+  display: inline-block;
+  padding: 0.25rem 0.8rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+}
+.uk-action {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.68rem 1.5rem;
+  background: var(--crimson);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+.uk-section-title {
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--navy);
+  color: var(--navy);
+  font-size: 1.5rem;
+}
+.uk-note-box {
+  padding: 2rem;
+  background: var(--navy);
+  color: #f6f4ef;
+  border-left: 6px solid var(--brass);
+}
+.uk-foot { padding: 1.6rem 1rem; text-align: center; background: #0e172a; color: #cbd5e1; font-size: 0.9rem; }
+
+/* Tour Page (ppongwat.html) */
+.uk-tour-banner {
+  padding: 4.5rem 1rem;
+  color: #fff;
+  background:
+    linear-gradient(100deg, rgba(20, 33, 61, 0.88), rgba(20, 33, 61, 0.55)),
+    url("https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1600&q=80") center / cover;
+}
+.uk-strip { background: #e8e2d5; border-bottom: 1px solid var(--rule); padding: 1.1rem 0; }
+.uk-strip strong { display: block; font-size: 1.25rem; color: var(--navy); }
+.uk-strip span { font-size: 0.85rem; color: #4b5563; }
+
+.uk-tile { height: 100%; background: var(--paper); border: 1px solid var(--rule); }
+.uk-tile img { width: 100%; height: 210px; object-fit: cover; }
+.uk-tile-body { padding: 1.15rem; }
+.uk-tile-body h3 { font-size: 1.15rem; color: var(--navy); margin-bottom: 0.4rem; }
+.uk-tile-body p { margin: 0; color: #4b5563; }
+
+.uk-table { background: var(--paper); border: 1px solid var(--rule); }
+.uk-table th { background: var(--navy); color: #fff; }
+
+/* Restaurant Page (pakcharo.html) */
+.uk-dine { background: #f2ece1; }
+.uk-dine-hero { padding: 3.2rem 0; background: #e4dac9; border-bottom: 1px solid var(--rule); }
+.uk-side-photo { width: 100%; height: 300px; object-fit: cover; border: 4px solid var(--paper); }
+
+.uk-menu-sheet { background: var(--paper); border: 1px solid var(--rule); padding: 0.5rem 1.5rem; }
+.uk-menu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1.15rem 0;
+  border-bottom: 1px dashed var(--rule);
+}
+.uk-menu-row:last-child { border-bottom: 0; }
+.uk-menu-row h3 { margin: 0 0 0.25rem; font-size: 1.2rem; color: var(--navy); }
+.uk-menu-row p { margin: 0; color: #4b5563; }
+.uk-price { font-weight: 700; color: var(--crimson); font-size: 1.15rem; white-space: nowrap; }
+
+.uk-card-flat { height: 100%; padding: 1.4rem; background: var(--paper); border-top: 4px solid var(--brass); border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); border-left: 1px solid var(--rule); }
+.uk-card-flat h3 { color: var(--navy); font-size: 1.15rem; }
+.uk-card-flat p { color: #4b5563; }
